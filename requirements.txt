@@ -1,0 +1,2 @@
+# Runtime dependencies for DeXFlow HID (Windows 11 ARM64 / x64 compatible)
+pyserial==3.5

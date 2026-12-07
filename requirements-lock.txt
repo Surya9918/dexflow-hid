@@ -1,0 +1,4 @@
+# Locked reproducible dependency versions verified for Python 3.11+ (ARM64 & x64 wheels/pure-python)
+pyserial==3.5
+setuptools==80.9.0
+wheel==0.45.1

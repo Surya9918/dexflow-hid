@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.pio/
+**/bin/
+**/obj/
+build/
+dist/
+logs/
+*.log
+.env
+.env.*
+!.env.example
+config/local_config.json
